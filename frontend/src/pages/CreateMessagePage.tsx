@@ -76,9 +76,9 @@ function CreateMessagePage() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50 py-8">
-      <div className="container mx-auto px-6 max-w-3xl">
-        <h1 className="text-4xl font-bold mb-8 text-gray-700">
+    <div className="bg-gray-50 py-8">
+      <div className="container mx-auto px-4 sm:px-6 max-w-3xl">
+        <h1 className="text-3xl sm:text-4xl font-bold mb-6 text-gray-800">
           Create New Message
         </h1>
 
@@ -91,11 +91,11 @@ function CreateMessagePage() {
 
         <form
           onSubmit={handleSubmit}
-          className="bg-white rounded-lg shadow-md p-6"
+          className="bg-white rounded-lg shadow-md p-5 sm:p-6"
         >
-          <div className="mb-6">
+          <div className="mb-5">
             <label
-              className="block text-gray-700 font-semibold mb-2"
+              className="block text-gray-700 font-semibold mb-2 text-sm sm:text-base"
               htmlFor="subject"
             >
               Subject <span className="text-red-500">*</span>
@@ -126,9 +126,9 @@ function CreateMessagePage() {
             </div>
           </div>
 
-          <div className="mb-6">
+          <div className="mb-5">
             <label
-              className="block text-gray-700 font-semibold mb-2"
+              className="block text-gray-700 font-semibold mb-2 text-sm sm:text-base"
               htmlFor="text"
             >
               Message <span className="text-red-500">*</span>
@@ -139,7 +139,7 @@ function CreateMessagePage() {
               onChange={handleTextChange}
               placeholder="Enter your message"
               rows={4}
-              className={`w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition resize-none ${
+              className={`w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition resize-none ${
                 errors.text ? "border-red-500" : "border-gray-300"
               }`}
             />

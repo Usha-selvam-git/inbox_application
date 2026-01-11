@@ -33,9 +33,9 @@ function LandingPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50">
-      <div className="container mx-auto px-6  py-12 max-w-4xl">
-        <div className="flex justify-between items-center mb-8">
+    <div className="bg-gray-50 h-full overflow-hidden">
+      <div className="container mx-auto px-6 py-12 max-w-4xl h-full flex flex-col">
+        <div className="flex justify-between items-center mb-4">
           <h1 className="text-4xl font-bold text-gray-700">Messages</h1>
           <button
             onClick={handleNewMessage}
@@ -60,19 +60,9 @@ function LandingPage() {
         )}
 
         {/* Message List */}
-        {!loading && !error && <MessageList messages={messages} />}
-
-        {!loading && !error && messages.length > 0 && (
-          <div className="flex justify-center items-center gap-4 mt-8">
-            <button className="text-gray-400 font-medium">
-              &lt;&lt; Previous
-            </button>
-            <button className="bg-white border border-gray-300 px-4 py-2 rounded font-medium">
-              1
-            </button>
-            <button className="text-blue-600 font-medium hover:text-blue-700">
-              Next &gt;&gt;
-            </button>
+        {!loading && !error && (
+          <div className="mt-6 flex-1 min-h-0">
+            <MessageList messages={messages} />
           </div>
         )}
 

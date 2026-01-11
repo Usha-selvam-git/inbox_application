@@ -7,13 +7,16 @@ import CreateMessagePage from "./pages/CreateMessagePage";
 function App() {
   return (
     <BrowserRouter>
-      <div className="min-h-screen bg-gray-50">
+      <div className="h-screen bg-gray-50 flex flex-col overflow-hidden">
         <Navbar />
-        <Routes>
-          <Route path="/" element={<LandingPage />} />
-          <Route path="/message/:id" element={<MessageDetailPage />} />
-          <Route path="/create" element={<CreateMessagePage />} />
-        </Routes>
+
+        <main className="flex-1 min-h-0">
+          <Routes>
+            <Route path="/" element={<LandingPage />} />
+            <Route path="/message/:id" element={<MessageDetailPage />} />
+            <Route path="/create" element={<CreateMessagePage />} />
+          </Routes>
+        </main>
       </div>
     </BrowserRouter>
   );

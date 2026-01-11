@@ -15,7 +15,7 @@ function MessageList({ messages }: MessageListProps) {
   }
 
   return (
-    <div className="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+    <div className="bg-white border border-gray-200 rounded-lg shadow-sm h-full overflow-y-auto">
       {messages.map((msg) => (
         <MessageItem key={msg.id} message={msg} />
       ))}
